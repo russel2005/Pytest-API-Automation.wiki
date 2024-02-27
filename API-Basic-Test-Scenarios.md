@@ -1,0 +1,30 @@
+Welcome to the Pytest-API-Automation wiki!
+1. SmokeTest
+2. Verify_success_response_status_code
+3. Verify_response_Content_Type_is_correct
+4. Verify_response_time_is_less_than_10s
+5. Verify_response_returns_empty_panelRosterRecords_list_when_providerGuid_missing_in_payload
+6. Verify_Internal_server_error_when_providerGuid_invalid_in_payload
+7. Verify_response_returns_empty_panelRosterRecords_list_when_providerGuid_is_empty_in_payload
+8. Verify_panelRosterRecords_list_has_all_required_keys_in_response
+9. Verify_panelRosterRecords_list_have_correct_data_type
+10. Verify_NGPanelRosterResult_Schema_is_correct
+11. Verify_Bad_request_when_BusinessGuid_missing_in_payload
+12. Verify_response_returns_empty_panelRosterRecords_list_when_BusinessGuid_empty_in_payload
+13. Verify_Bad_request_when_BusinessGuid_invalid_in_payload
+14. Verify_Unauthorized_when_bearer_token_missing
+15. Verify_Unauthorized_when_traceability-id_missing_in_header
+16. Verify_Unauthorized_when_TIN_missing_in_header
+17. Verify_Forbidden_response_when_invalid_bearer_token_use
+18. Verify_Internal_server_error_when_missing_ROUTEID_in_payload
+19. Verify_Internal_server_error_when_invalid_ROUTEID_in_payload
+20. Verify_Internal_server_error_when_empty_ROUTEID_in_payload
+
+payload:
+```
+{
+"businessGuid": "CA0B3A18-0000-0000-1234-0026FB301BE1",
+"providerGuid": "21166ED6-1111-0000-1234-C89EC514741D",
+"routeId":"COM"
+}
+```
